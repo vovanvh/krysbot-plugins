@@ -1,0 +1,12 @@
+{
+  "name": "correction-log",
+  "displayName": "Correction Log",
+  "version": "1.0.6",
+  "description": "Correction Log keeps the mistakes you make while you practise a language you are learning. When you write or dictate in that language, or ask to be corrected, each mistake is saved with the corrected sentence, a short explanation and its type. Ask about your mistakes or what to practise, and it answers from your latest corrections and your recurring mistake patterns.",
+  "author": {
+    "name": "Krys",
+    "url": "https://correction-log.krysbot.com"
+  },
+  "homepage": "https://correction-log.krysbot.com",
+  "license": "MIT"
+}

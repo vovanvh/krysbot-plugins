@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "correction-log": {
+      "type": "http",
+      "url": "https://api.krysbot.com/mcp/correction-log"
+    }
+  }
+}
