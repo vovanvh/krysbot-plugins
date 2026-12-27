@@ -1,0 +1,12 @@
+{
+  "name": "summary-app",
+  "displayName": "Summary App",
+  "version": "1.0.0",
+  "description": "Summary App reads the YouTube videos and web pages you link to and summarises them in the language of your conversation, part by part for long content. It asks before reading a link unless you already asked for a summary. After the summary you can ask questions on the text, or save the video or page with its summary to your Summary App library.",
+  "author": {
+    "name": "Krys",
+    "url": "https://summary-app.krysbot.com"
+  },
+  "homepage": "https://summary-app.krysbot.com",
+  "license": "MIT"
+}

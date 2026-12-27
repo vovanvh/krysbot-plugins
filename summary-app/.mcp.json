@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "summary-app": {
+      "type": "http",
+      "url": "https://api.krysbot.com/mcp/summary-app"
+    }
+  }
+}
